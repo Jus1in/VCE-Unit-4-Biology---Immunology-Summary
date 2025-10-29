@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VCE Unit 4 Biology – Immunology Summary</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:600,400|Lora:400,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #2d7ff9;
+      --background: #f8fafc;
+      --text: #222;
+      --header-bg: #fff;
+      --sidebar-bg: #f3f6fa;
+      --table-header: #f0f4f9;
+      --border: #e2e8f0;
+    }
+    body {
+      margin: 0;
+      font-family: 'Lora', serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .header {
+      background: var(--header-bg);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+      padding: 2rem 0 1rem 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--accent);
+      margin: 0 0 0.3em 0;
+    }
+    .header p {
+      margin: 0;
+      color: #666;
+      font-size: 1.1em;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 400;
+    }
+    .main-container {
+      display: flex;
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      gap: 2rem;
+    }
+    nav {
+      min-width: 240px;
+      background: var(--sidebar-bg);
+      border-radius: 12px;
+      padding: 1.5rem 1rem;
+      position: sticky;
+      top: 6rem;
+      height: fit-content;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    nav li {
+      margin-bottom: 1.1em;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-family: 'Montserrat', sans-serif;
+      transition: color 0.2s;
+      font-size: 1.02em;
+    }
+    nav a:hover,
+    nav a.active {
+      color: #174ea6;
+      text-decoration: underline;
+    }
+    main {
+      flex: 1 1 0;
+      background: #fff;
+      border-radius: 12px;
+      padding: 2rem 2rem 2.5rem 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+    section {
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.65rem;
+      color: var(--accent);
+      margin-top: 0.5em;
+      margin-bottom: 0.7em;
+    }
+    h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.2rem;
+      color: #174ea6;
+      margin-top: 2rem;
+      margin-bottom: 0.7em;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1em 0;
+      font-size: 1em;
+      background: #fff;
+    }
+    th, td {
+      padding: 0.7em 0.7em;
+      border: 1px solid var(--border);
+      text-align: left;
+    }
+    th {
+      background: var(--table-header);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      color: #222;
+    }
+    code, .code {
+      background: #f4f7fb;
+      font-family: 'Fira Mono', monospace;
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+      font-size: 0.97em;
+      color: #222;
+    }
+    .diagram-placeholder {
+      background: #e9f0fb;
+      border: 1.5px dashed #b6cef7;
+      border-radius: 10px;
+      color: #2764ae;
+      text-align: center;
+      padding: 1.3em;
+      font-style: italic;
+      margin: 1.2em 0;
+      font-size: 1.05em;
+    }
+    .reference {
+      font-size: 0.96em;
+      color: #555;
+      margin-top: 2em;
+      border-top: 1px solid #e0e8f0;
+      padding-top: 1em;
+    }
+    @media (max-width: 900px) {
+      .main-container {
+        flex-direction: column;
+      }
+      nav {
+        position: static;
+        max-width: 100%;
+        margin-bottom: 1.5rem;
+      }
+    }
+    @media (max-width: 600px) {
+      main {
+        padding: 1rem 0.7rem;
+      }
+      nav {
+        padding: 1rem 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>VCE Unit 4 Biology – Immunology Summary</h1>
+    <p>Aligned with the Victorian Curriculum and Assessment Authority (VCAA) Study Design</p>
+  </div>
+  <div class="main-container">
+    <nav>
+      <ul>
+        <li><a href="#introduction">1. Introduction to Immunity</a></li>
+        <li><a href="#pathogens">2. Pathogens and Disease</a></li>
+        <li><a href="#immune-system">3. Human Immune System</a></li>
+        <li><a href="#immune-response">4. The Immune Response</a></li>
+        <li><a href="#vaccination">5. Immunity and Vaccination</a></li>
+        <li><a href="#malfunctions">6. Immune System Malfunctions</a></li>
+        <li><a href="#immunotherapy">7. Immunotherapy & Applications</a></li>
+        <li><a href="#glossary">8. Glossary</a></li>
+      </ul>
+    </nav>
+    <main>
+      <section id="introduction">
+        <h2>1. Introduction to Immunity</h2>
+        <ul>
+          <li><b>Immunity:</b> Ability of an organism to resist infection or disease.</li>
+          <li><b>Antigen:</b> Molecule (often on pathogens) recognized as foreign, elicits immune response.</li>
+          <li><b>Pathogen:</b> Disease-causing organism (bacteria, viruses, fungi, parasites).</li>
+        </ul>
+      </section>
+
+      <section id="pathogens">
+        <h2>2. Pathogens and Disease</h2>
+        <table>
+          <tr>
+            <th>Pathogen Type</th>
+            <th>Examples</th>
+            <th>Features</th>
+          </tr>
+          <tr>
+            <td>Bacteria</td>
+            <td><i>E. coli</i>, TB</td>
+            <td>Prokaryotic, reproduce by binary fission</td>
+          </tr>
+          <tr>
+            <td>Viruses</td>
+            <td>HIV, Influenza</td>
+            <td>Acellular, require host to replicate</td>
+          </tr>
+          <tr>
+            <td>Fungi</td>
+            <td>Athlete’s foot</td>
+            <td>Eukaryotic, uni/multicellular</td>
+          </tr>
+          <tr>
+            <td>Parasites</td>
+            <td>Malaria (<i>Plasmodium</i>)</td>
+            <td>Live on/in host, eukaryotic</td>
+          </tr>
+        </table>
+        <p><b>Transmission:</b> Direct contact, airborne, vector-borne, contaminated food/water.</p>
+      </section>
+
+      <section id="immune-system">
+        <h2>3. The Human Immune System</h2>
+        <h3>Physical and Chemical Barriers</h3>
+        <table>
+          <tr>
+            <th>Barrier</th>
+            <th>Example</th>
+            <th>Function</th>
+          </tr>
+          <tr>
+            <td>Skin</td>
+            <td>Intact skin</td>
+            <td>Blocks pathogen entry</td>
+          </tr>
+          <tr>
+            <td>Mucous membranes</td>
+            <td>Respiratory tract</td>
+            <td>Traps microbes</td>
+          </tr>
+          <tr>
+            <td>Secretions</td>
+            <td>Tears, saliva, stomach acid</td>
+            <td>Destroy/inhibit pathogens</td>
+          </tr>
+        </table>
+        <h3>Innate (Non-specific) Immunity</h3>
+        <ul>
+          <li>First line: Physical and chemical barriers</li>
+          <li>Second line: Non-specific cellular responses</li>
+        </ul>
+        <table>
+          <tr>
+            <th>Component</th>
+            <th>Function</th>
+          </tr>
+          <tr>
+            <td>Phagocytes</td>
+            <td>Engulf/destroy pathogens (macrophages, neutrophils)</td>
+          </tr>
+          <tr>
+            <td>Natural Killer Cells</td>
+            <td>Destroy virus-infected &amp; cancer cells</td>
+          </tr>
+          <tr>
+            <td>Complement Proteins</td>
+            <td>Lyse pathogens, enhance phagocytosis</td>
+          </tr>
+          <tr>
+            <td>Interferons</td>
+            <td>Antiviral proteins, alert neighboring cells</td>
+          </tr>
+          <tr>
+            <td>Inflammation</td>
+            <td>Isolates/eliminates pathogens, initiates repair</td>
+          </tr>
+        </table>
+        <h3>Adaptive (Specific) Immunity</h3>
+        <ul>
+          <li>Slower, specific, has memory</li>
+          <li><b>Lymphocytes:</b> B cells, T cells</li>
+          <li><b>APCs:</b> Dendritic cells, macrophages (present antigens)</li>
+        </ul>
+      </section>
+
+      <section id="immune-response">
+        <h2>4. The Immune Response</h2>
+        <h3>Inflammatory Response</h3>
+        <ol>
+          <li>Pathogen breaches barrier</li>
+          <li>Damaged cells release cytokines &amp; histamines</li>
+          <li>Blood vessels dilate, become permeable</li>
+          <li>White blood cells migrate to site</li>
+        </ol>
+        <div class="diagram-placeholder">
+          [Insert diagram: Inflammatory Response Flowchart]
+        </div>
+        <h3>Humoral Immunity (B cell-mediated)</h3>
+        <ul>
+          <li>B cells produce specific antibodies</li>
+          <li>Antibodies neutralize pathogens, mark for destruction</li>
+          <li>Memory B cells provide long-term immunity</li>
+        </ul>
+        <div class="diagram-placeholder">
+          [Insert diagram: Antibody Structure & Humoral Response]
+        </div>
+        <h3>Cell-mediated Immunity (T cell-mediated)</h3>
+        <ul>
+          <li>Cytotoxic T cells destroy infected cells</li>
+          <li>Helper T cells activate B &amp; cytotoxic T cells</li>
+          <li>Memory T cells provide faster future response</li>
+        </ul>
+      </section>
+
+      <section id="vaccination">
+        <h2>5. Immunity and Vaccination</h2>
+        <table>
+          <tr>
+            <th>Type of Immunity</th>
+            <th>Description</th>
+            <th>Example</th>
+          </tr>
+          <tr>
+            <td>Natural Active</td>
+            <td>Immunity from infection/exposure</td>
+            <td>Recovering from measles</td>
+          </tr>
+          <tr>
+            <td>Artificial Active</td>
+            <td>Immunity from vaccination</td>
+            <td>Receiving MMR vaccine</td>
+          </tr>
+          <tr>
+            <td>Natural Passive</td>
+            <td>Antibodies passed naturally</td>
+            <td>Maternal antibodies</td>
+          </tr>
+          <tr>
+            <td>Artificial Passive</td>
+            <td>Antibodies injected</td>
+            <td>Antivenom</td>
+          </tr>
+        </table>
+        <p><b>Vaccination:</b> Introduction of antigens (inactivated/attenuated pathogens, subunits) to stimulate adaptive immune response and memory cell formation.</p>
+        <div class="diagram-placeholder">
+          [Insert diagram: Vaccination Process]
+        </div>
+      </section>
+
+      <section id="malfunctions">
+        <h2>6. Immune System Malfunctions</h2>
+        <h3>Allergies</h3>
+        <ul>
+          <li>Hypersensitive immune response to harmless substances (allergens)</li>
+          <li>Involves IgE antibodies, histamine release</li>
+        </ul>
+        <h3>Autoimmune Diseases</h3>
+        <ul>
+          <li>Immune system attacks self-cells</li>
+          <li>Examples: Type 1 Diabetes, Multiple Sclerosis</li>
+        </ul>
+        <h3>Immunodeficiency Diseases</h3>
+        <ul>
+          <li>Immune system fails to respond adequately</li>
+          <li>Can be inherited (SCID) or acquired (HIV/AIDS)</li>
+        </ul>
+      </section>
+
+      <section id="immunotherapy">
+        <h2>7. Immunotherapy & Applications</h2>
+        <ul>
+          <li><b>Monoclonal antibodies:</b> Lab-produced molecules mimicking immune responses; used in cancer therapies, diagnostics.</li>
+          <li><b>Checkpoint inhibitors:</b> Drugs helping immune system recognize and attack cancer cells.</li>
+          <li><b>CAR-T cell therapy:</b> Patient’s T cells engineered to target cancer.</li>
+        </ul>
+      </section>
+
+      <section id="glossary">
+        <h2>8. Glossary</h2>
+        <table>
+          <tr>
+            <th>Term</th>
+            <th>Definition</th>
+          </tr>
+          <tr>
+            <td>Antibody</td>
+            <td>Y-shaped protein produced by B cells that binds to antigens</td>
+          </tr>
+          <tr>
+            <td>Antigen</td>
+            <td>Substance recognized as foreign by immune system</td>
+          </tr>
+          <tr>
+            <td>Cytokine</td>
+            <td>Protein mediating and regulating immunity, inflammation</td>
+          </tr>
+          <tr>
+            <td>Memory cell</td>
+            <td>Long-lived lymphocyte for rapid future response</td>
+          </tr>
+          <tr>
+            <td>Phagocytosis</td>
+            <td>Engulfing of particles/pathogens by cells</td>
+          </tr>
+        </table>
+      </section>
+
+      <div class="reference">
+        <b>References:</b><br>
+        VCAA VCE Biology Study Design 2023–2027<br>
+        <a href="https://www.vcaa.vic.edu.au/curriculum/vce/vce-study-designs/biology/Pages/Index.aspx" target="_blank">
+          https://www.vcaa.vic.edu.au/curriculum/vce/vce-study-designs/biology/Pages/Index.aspx
+        </a>
+      </div>
+    </main>
+  </div>
+  <script>
+    // Simple scrollspy for nav highlighting
+    document.addEventListener("DOMContentLoaded", function() {
+      const sections = document.querySelectorAll("main section[id]");
+      const navLinks = document.querySelectorAll("nav a");
+      window.addEventListener("scroll", function() {
+        let current = "";
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop - 120;
+          if (pageYOffset >= sectionTop) {
+            current = section.getAttribute("id");
+          }
+        });
+        navLinks.forEach(link => {
+          link.classList.remove("active");
+          if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
